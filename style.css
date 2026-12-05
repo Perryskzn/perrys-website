@@ -196,7 +196,7 @@ footer a{color:#cfdae4}
 .pmedia figure{margin:0}
 .pmedia img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px;display:block}
 .pvid{grid-row:span 2}
-.pvid{display:flex;justify-content:center;background:#000;border-radius:14px}
+.pvid{display:flex;justify-content:center;border-radius:14px}
 .pvid video{display:block;height:520px;width:auto;max-width:100%;aspect-ratio:9/16;object-fit:contain;border-radius:14px;background:#000}
 @media(max-width:780px){.pbody{grid-template-columns:1fr}.phead{flex-direction:column;align-items:flex-start}.pvid{grid-row:auto}.pvid video{height:auto;width:100%;max-height:none}}
 
@@ -206,4 +206,4 @@ footer a{color:#cfdae4}
 @media(max-width:780px){.vid video{width:100%;height:auto;max-height:none}}
 
 /* Thin gold frame on every video (applies automatically to any new video) */
-video{border:2px solid #b8924a;box-sizing:border-box}
+video{border:2px solid #b8924a;box-sizing:content-box;background:#fbf8f2 !important;object-fit:cover !important}
