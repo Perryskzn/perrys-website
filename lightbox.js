@@ -64,9 +64,18 @@
     var t = e.target;
     if (!t || t.tagName !== 'IMG' || box.contains(t)) return;
     if (t.classList.contains('flogo') || t.classList.contains('plogo')) return;
+    if (t.closest('.thumbs')) return; /* one click on a small photo only swaps the big one */
     var group = t.closest(GROUPS);
     if (!group) return;
     open(group, t);
+  });
+
+  /* double-click a small photo to open it large */
+  document.addEventListener('dblclick', function (e) {
+    var t = e.target;
+    if (!t || t.tagName !== 'IMG' || !t.closest('.thumbs')) return;
+    var group = t.closest(GROUPS);
+    if (group) open(group, t);
   });
 
   box.addEventListener('click', function (e) {
